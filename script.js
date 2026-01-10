@@ -4,33 +4,35 @@ center.addEventListener("click", () => {
   const body = document.body
   Swal.fire({
     title: "Este peluche sera para ti",
-    text: "Te amo mucho mi amor y espero durar mucho tiempo mas a tu lado.",
-    imageUrl: "https://m.media-amazon.com/images/I/61hy4HWv2yL.jpg",
+    text: "Te amor eres muy especial para mi y quiero tenerte toda la vida.",
+    imageUrl: "../image.webp",
     imageWidth: 250,
     imageHeight: 250,
     imageAlt: "Custom image",
     html: `
     <b>Te dedico esta musica.</b>
-    <a class="song" href="https://www.youtube.com/watch?v=XNGWDH-6yv8&list=RDXNGWDH-6yv8&start_radio=1" target="_blank" >Escuchala mi amor.</a>
+    <a class="song" href="https://www.youtube.com/watch?v=PD3gAjiqnMg&list=RDPD3gAjiqnMg&start_radio=1" target="_blank" >Escuchala mi amor.</a>
   `,
   });
   body.classList.remove("swal2-height-auto")
 })
 
 
+
+
 const phrases = [
-  "Me encanta tu voz.",
-  "A tu lado todo tiene sentido.",
-  "Mi lugar favorito es contigo, sin importar dónde.",
-  "Gracias por devolverme la ilusión.",
-  "Juntos no somos perfectos, pero sí reales.",
-  "Te elegiría incluso en mis peores días.",
-  "Tu amor es el refugio que siempre busqué.",
-  "Eres la razón de mi nueva felicidad.",
-  "A tu lado me siento completo y fuerte.",
-  "Quiero estar contigo, hoy y siempre.",
-  "Hiciste renacer lo que creí perdido.",
-  "Eres mi casualidad más bonita."
+  "Eres mía, Xiomara, y ese es mi mayor orgullo.",
+  "No te comparto con nadie; tu amor me pertenece.",
+  "Eres lo mejor de mi vida y no pienso soltarte.",
+  "Tú y yo solos contra el mundo, como mi propiedad.",
+  "Amo que seas mía y que yo sea tu único refugio.",
+  "Nadie te mirará como yo, porque eres solo para mí.",
+  "Eres mi tesoro privado y te cuidaré de todo.",
+  "Ni el karma ni tu ex; tú eres mía por elección.",
+  "Tu lugar es a mi lado, hoy y para siempre.",
+  "Te quiero solo para mí, grabada en mi piel.",
+  "Eres mi mundo entero y yo soy tu dueño.",
+  "No hay espacio para nadie más, solo para mi Xiomara."
 ];
 
 let phraseIndex = 0;
