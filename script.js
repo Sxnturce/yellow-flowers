@@ -21,18 +21,18 @@ center.addEventListener("click", () => {
 
 
 const phrases = [
-  "Eres mía, Xiomara, y ese es mi mayor orgullo.",
-  "No te comparto con nadie; tu amor me pertenece.",
-  "Eres lo mejor de mi vida y no pienso soltarte.",
-  "Tú y yo solos contra el mundo, como mi propiedad.",
-  "Amo que seas mía y que yo sea tu único refugio.",
-  "Nadie te mirará como yo, porque eres solo para mí.",
-  "Eres mi tesoro privado y te cuidaré de todo.",
-  "Ni el karma ni tu ex; tú eres mía por elección.",
-  "Tu lugar es a mi lado, hoy y para siempre.",
-  "Te quiero solo para mí, grabada en mi piel.",
-  "Eres mi mundo entero y yo soy tu dueño.",
-  "No hay espacio para nadie más, solo para mi Xiomara."
+  "Te amo para siempre, Xiomara, eres lo único que me importa.",
+  "No importa lo que pase, yo siempre estaré contigo.",
+  "Mientras estés conmigo, nunca más volveremos a estar solos.",
+  "Eres mía y mi único plan es hacerte feliz toda la vida.",
+  "Nada ni nadie nos va a separar, te quiero solo para mí.",
+  "Prometo estar a tu lado en cada batalla, porque eres mi mundo.",
+  "Tú eres mi destino y yo soy el tuyo, para siempre.",
+  "A tu lado me siento completo, no te soltaré nunca.",
+  "Eres lo mejor que tengo y voy a cuidarte como mi tesoro más valioso.",
+  "Nuestro amor es real y eterno, que el resto diga lo que quiera.",
+  "Toda mi vida es tuya, así como tú eres solo para mí.",
+  "Gracias por estar en mi vida; no te dejaré ir jamás."
 ];
 
 let phraseIndex = 0;
